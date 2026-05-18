@@ -1,6 +1,6 @@
 # NovaMesh Contract
 
-NovaMesh is a professional product repository for a unified AI agent marketplace on Stellar. This repo contains the product requirements document, launch strategy, and collaboration guidelines for building a crypto-native agent discovery and monetization platform.
+NovaMesh is a professional product for a unified AI agent marketplace on Stellar. This repo contains the product requirements document and collaboration guidelines for building a crypto-native agent discovery and monetization platform.
 
 ## Repository Contents
 
