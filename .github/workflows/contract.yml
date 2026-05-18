@@ -1,0 +1,27 @@
+name: Soroban contract CI
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  build-test-contract:
+    name: Build and test Soroban contract
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Rust toolchain
+        uses: actions-rs/toolchain@v1
+        with:
+          toolchain: stable
+          override: true
+      - name: Install cargo components
+        run: |
+          rustup component add rustfmt
+      - name: Run cargo test for contract
+        working-directory: contract
+        run: cargo test --workspace --all-targets
